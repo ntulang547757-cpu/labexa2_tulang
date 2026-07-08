@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "488195369496",
+    "project_id": "labexam2-af190",
+    "storage_bucket": "labexam2-af190.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488195369496:android:0a41bb056a8ee3726f716d",
+        "android_client_info": {
+          "package_name": "com.example.labexa2_tulang"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0YdLquO7-i1D4I475wi0vbA-nP-a-t0w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
